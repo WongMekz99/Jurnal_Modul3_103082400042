@@ -1,0 +1,16 @@
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\obj\Debug\net10.0-windows\Jurnal_Modul3_103082400042.Form1.resources
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\obj\Debug\net10.0-windows\Jurnal_Modul3_103082400042.csproj.GenerateResource.cache
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\obj\Debug\net10.0-windows\Jurnal_Modul3_103082400042.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\obj\Debug\net10.0-windows\Jurnal_Modul3_103082400042.AssemblyInfoInputs.cache
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\obj\Debug\net10.0-windows\Jurnal_Modul3_103082400042.AssemblyInfo.cs
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\obj\Debug\net10.0-windows\Jurnal_Modul3_103082400042.csproj.CoreCompileInputs.cache
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\bin\Debug\net10.0-windows\Jurnal_Modul3_103082400042.exe
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\bin\Debug\net10.0-windows\Jurnal_Modul3_103082400042.deps.json
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\bin\Debug\net10.0-windows\Jurnal_Modul3_103082400042.runtimeconfig.json
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\bin\Debug\net10.0-windows\Jurnal_Modul3_103082400042.dll
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\bin\Debug\net10.0-windows\Jurnal_Modul3_103082400042.pdb
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\obj\Debug\net10.0-windows\Jurnal_Modul3_103082400042.dll
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\obj\Debug\net10.0-windows\refint\Jurnal_Modul3_103082400042.dll
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\obj\Debug\net10.0-windows\Jurnal_Modul3_103082400042.pdb
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\obj\Debug\net10.0-windows\Jurnal_Modul3_103082400042.genruntimeconfig.cache
+C:\Projects\C#\Jurnal_Modul3_103082400042\Jurnal_Modul3_103082400042\obj\Debug\net10.0-windows\ref\Jurnal_Modul3_103082400042.dll
